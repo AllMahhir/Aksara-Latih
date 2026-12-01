@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="id" data-accent="green" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta
+      name="google-site-verification"
+      content="VBWZRS8_OTZgTAgSy_w4U7gc6j4sKbESODLl3wBQC04"
+    />
+    <link rel="icon" href="/favicon.ico" />
+    <title>Aksara Latih — Pembuat Latihan Soal AI Terstruktur</title>
+    <meta
+      name="description"
+      content="Aplikasi pembuat latihan soal berbasis AI yang terstruktur dan personal dengan pengatur waktu, tingkat kesulitan, kunci jawaban, dan pembahasan lengkap."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:site_name" content="Aksara Latih" />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:title" content="Aksara Latih — Pembuat Latihan Soal AI Terstruktur" />
+    <meta
+      property="og:description"
+      content="Aplikasi pembuat latihan soal berbasis AI yang terstruktur dan personal dengan pengatur waktu, tingkat kesulitan, kunci jawaban, dan pembahasan lengkap."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Aksara Latih — Pembuat Latihan Soal AI Terstruktur" />
+    <meta
+      name="twitter:description"
+      content="Aplikasi pembuat latihan soal berbasis AI yang terstruktur dan personal dengan pengatur waktu, tingkat kesulitan, kunci jawaban, dan pembahasan lengkap."
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Aksara Latih",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "All",
+        "inLanguage": "id",
+        "description": "Aplikasi pembuat latihan soal berbasis AI yang terstruktur dan personal dengan pengatur waktu, tingkat kesulitan, kunci jawaban, dan pembahasan lengkap.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "IDR"
+        }
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Noto+Sans+Javanese:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('aksara_theme');
+          var accent = localStorage.getItem('aksara_accent');
+          if (theme === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+          if (accent === 'blue') {
+            document.documentElement.setAttribute('data-accent', 'blue');
+          } else {
+            document.documentElement.setAttribute('data-accent', 'green');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

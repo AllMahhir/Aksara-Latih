@@ -1,0 +1,8 @@
+{
+  "name": "Aksara Latih",
+  "description": "Aplikasi pembuat latihan soal berbasis AI yang terstruktur dan personal dengan pengatur waktu, tingkat kesulitan, kunci jawaban, dan pembahasan lengkap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
